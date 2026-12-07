@@ -1,0 +1,10 @@
+# Backups, data and secrets never go to git
+*.bak*
+secret
+password
+api-key
+messages.jsonl
+messages.jsonl.*
+*.log
+checks/
+.DS_Store
